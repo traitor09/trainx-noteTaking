@@ -1,0 +1,141 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+
+html, body {
+    height: 100vh;
+    width: 100vw;
+    box-sizing: border-box;
+    background-color:#1B1B32;
+}
+
+.all{
+    width: 50%;
+    margin: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color:#353A41;
+    color: #F9F9F9;
+    border-radius: 12px;
+    box-shadow: 0 0 10px white;
+}
+
+h1{
+    margin: 10px;
+    font-weight:lighter;
+}
+
+.main{
+    width: 100%;
+    background-color:#1B1D20;
+    display: flex;
+    flex-direction: column;
+}
+
+.title{
+    padding: 8px;
+    margin: 8px;
+    font-size: 16px;
+    color: #C678DD;
+    background-color:#1B1D20;
+    box-shadow: inset 0 0 15px #353A41;
+    border-style:none;
+}
+
+.text{
+    padding: 8px;
+    margin: 8px;
+    font-size: 12px;
+    height: 100px;
+    background-color:#1B1D20;
+    box-shadow: 0 0 15px #353A41 inset;
+    border-style:none;
+    color:#98C379;
+}
+
+.add{
+    border-style:none;
+    border-radius: 4px;
+    font-size: 16px;
+    padding: 6px;
+    background-color: #61AFEF;
+    color: #F9F9F9;
+}
+
+.add:hover{
+    color: black;
+}
+
+h3{
+    margin: 10px;
+    font-weight:lighter;
+}
+
+/*
+#A677CC;
+#3B82F6E6;
+#60A5FA; OUTER BLUE
+#98C379; GRASS GREEN
+#ABB2BF; WHITE LIGHT
+#C678DD; PINK
+#E0C675; RED
+#61AFEF; BLUE
+#1B1D20; BLACK
+#353A41; DARK GREY
+#1B1B32; DARK BG BLUE
+*/
+
+.boss{
+    display:grid;
+    padding: 12px;
+    background-color:#1B1D20;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 12px;
+}
+
+.box{
+    margin:12px;
+    padding: 10px;
+    box-shadow: 0 1px 4px white;
+    border-radius: 4px;
+}
+
+.btn{
+    padding: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    width: 100%;
+    color:#3B82F6E6;
+    background-color: #353A41;
+    border-style:none;
+    border-radius: 6px;
+    box-shadow : inset 0 0 1px white;
+}
+.btn:hover{
+    color: red;
+}
+
+h4{
+    font-size:18px;
+    margin: 4px;
+    color: #C678DD;
+}
+
+p{
+    margin: 4px;
+    color:#98C379;
+}
+
+
+
+
+
+
+
+
+
+
+
+
